@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* Add this line right below your tailwind import */
+@theme {
+  --animate-*: initial; 
+}
+@variant dark (&:where(.dark, .dark *));
